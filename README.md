@@ -85,16 +85,14 @@ MATLAB-LiDAR-SLAM
 ├── report
 │   └── MATLAB_SLAM_Report.pdf
 ├── src
-│   ├── main.m
-│   ├── preprocessing.m
-│   ├── slamPipeline.m
-│   └── visualization.m
+│   └── SLAM.m
 ├── data
 |    └── SlamData.mat
 └── results
     ├── sample_scan.png
     ├── occupancy_compare.png
     ├── pose_graph_compare.png
+    ├── threshold_compare.png
     └── trajectory_compare.png
 
 ```
@@ -117,21 +115,23 @@ git clone https://github.com/your-username/MATLAB-LiDAR-SLAM.git
 cd MATLAB-LiDAR-SLAM
 ```
 
-Open MATLAB and navigate to the project folder.
+Open the repository in MATLAB and navigate to the `src` directory.
 
-Run the main SLAM pipeline:
+Run the script:
 
 ```matlab
-run('src/main.m')
+run('SLAM.m')
 ```
 
 The script will:
 
 - Load the LiDAR dataset
+- Visualize LiDAR scan
 - Construct the SLAM pose graph
-- Detect loop closures
+- Detect and optimize loop closures
 - Optimize the trajectory
 - Generate the final occupancy map
+- Print SLAM statistics
 
 ---
 
