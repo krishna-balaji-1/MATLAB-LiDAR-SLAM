@@ -1,5 +1,7 @@
 # MATLAB LiDAR SLAM Pipeline
 
+🏆 **Top Performer, MATLAB SLAM Challenge**, Aeromodelling Club, IIT Guwahati ([announcement](https://www.instagram.com/p/DcqR_CNmO1q/))
+
 ![MATLAB](https://img.shields.io/badge/MATLAB-R2024a-orange?style=for-the-badge&logo=mathworks)
 ![Navigation Toolbox](https://img.shields.io/badge/Navigation-Toolbox-blue?style=for-the-badge)
 ![LiDAR](https://img.shields.io/badge/LiDAR-SLAM-success?style=for-the-badge)
