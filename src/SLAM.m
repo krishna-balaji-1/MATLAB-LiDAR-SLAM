@@ -1,4 +1,4 @@
-%load('../data/SlamData.mat');    
+load('../data/SlamData.mat');    
 count = numel(scans);
 
 
