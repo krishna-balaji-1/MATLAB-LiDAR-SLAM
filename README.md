@@ -111,7 +111,7 @@ MATLAB-LiDAR-SLAM
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/MATLAB-LiDAR-SLAM.git
+git clone https://github.com/krishna-balaji-1/MATLAB-LiDAR-SLAM.git
 cd MATLAB-LiDAR-SLAM
 ```
 
